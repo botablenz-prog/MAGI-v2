@@ -24,7 +24,7 @@ Output includes:
 **Option A — pip (recommended)**
 
 ```bash
-git clone https://github.com/botablenz-prog/magi-v2.git
+git clone https://github.com/botablenz-prog/MAGI-v2.git
 cd magi-v2
 pip install -r requirements.txt
 ```
