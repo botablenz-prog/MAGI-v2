@@ -1,3 +1,7 @@
+# Internal project notes — not for public repo
+InitialPrompt.md
+ToDoList.md
+
 # Environment — never commit API keys
 .env
 .env.local
