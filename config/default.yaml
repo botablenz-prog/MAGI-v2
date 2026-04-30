@@ -1,0 +1,36 @@
+# MAGI Runtime Configuration
+# All settings here can be overridden by CLI flags.
+
+decision_mode: "judge" # "vote" | "judge"
+provider: "openrouter"
+
+debate:
+  enabled: true
+  rounds: 3 # number of deliberation rounds before final decision
+
+scoring:
+  method: "semantic" # "string_distance" | "semantic"
+  minority_global_threshold: 0.25 # global gate: below this disagreement score, minority report is suppressed
+
+web_search:
+  enabled: true # set true to fetch live web results before agents answer
+  provider: "tavily" # "duckduckgo" (no API key needed) | "tavily" (set TAVILY_API_KEY in .env)
+  max_results: 3
+
+judge:
+  enabled: true
+  model: "openai/gpt-4o"
+  temperature: 0.2
+  max_output_tokens: 4096
+  persona: |
+    You are an impartial, highly analytical judge. You have been presented with
+    multiple expert perspectives on a question. Your task is to evaluate each
+    perspective on its merits, identify the strongest reasoning, reconcile
+    contradictions where possible, and produce a single authoritative final answer.
+    You must respond only in valid JSON.
+
+mission_extractor:
+  enabled: true
+  model: "google/gemini-2.0-flash-001"
+  temperature: 0.0
+  max_output_tokens: 512

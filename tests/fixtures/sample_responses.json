@@ -1,0 +1,32 @@
+[
+  {
+    "agent_name": "Melchior",
+    "model": "anthropic/claude-haiku-4-5",
+    "role": "scientific_analyst",
+    "answer": "Based on available evidence, the answer is yes with high confidence.",
+    "reasoning": "Multiple peer-reviewed studies support this conclusion.",
+    "confidence": 0.87,
+    "raw_text": "{\"answer\": \"Based on available evidence, the answer is yes with high confidence.\", \"reasoning\": \"Multiple peer-reviewed studies support this conclusion.\", \"confidence\": 0.87}",
+    "parse_success": true
+  },
+  {
+    "agent_name": "Balthasar",
+    "model": "openai/gpt-4o-mini",
+    "role": "strategic_advisor",
+    "answer": "Yes, the evidence points clearly in that direction.",
+    "reasoning": "Stakeholder analysis and second-order effects support this.",
+    "confidence": 0.75,
+    "raw_text": "{\"answer\": \"Yes, the evidence points clearly in that direction.\", \"reasoning\": \"Stakeholder analysis and second-order effects support this.\", \"confidence\": 0.75}",
+    "parse_success": true
+  },
+  {
+    "agent_name": "Caspar",
+    "model": "google/gemini-flash-1.5",
+    "role": "creative_synthesizer",
+    "answer": "Actually, I would challenge the premise. The real answer depends on how you define the question.",
+    "reasoning": "There is a hidden assumption in the framing that changes the answer entirely.",
+    "confidence": 0.60,
+    "raw_text": "{\"answer\": \"Actually, I would challenge the premise. The real answer depends on how you define the question.\", \"reasoning\": \"There is a hidden assumption in the framing that changes the answer entirely.\", \"confidence\": 0.60}",
+    "parse_success": true
+  }
+]

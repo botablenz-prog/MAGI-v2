@@ -1,0 +1,31 @@
+# MAGI v2 dependencies
+
+# Core
+pydantic>=2.0
+httpx>=0.27
+pyyaml>=6.0
+python-dotenv>=1.0
+
+# CLI
+rich>=13.0           # terminal formatting (optional but recommended)
+
+# Optional: better JSON repair (layer 4 of JSONCleaner)
+json-repair>=0.28
+
+# Semantic disagreement scoring
+sentence-transformers>=3.0
+scikit-learn>=1.0
+
+# PDF support in data/ folder (optional)
+pypdf>=4.0              # pip install pypdf  — needed only for .pdf files in data/
+
+# Web search (optional, for web_search.enabled: true)
+duckduckgo-search>=6.0   # no API key needed
+tavily-python>=0.3       # set web_search.provider: tavily and add TAVILY_API_KEY to .env
+
+# Web UI
+chainlit>=2.0
+
+# Future: FastAPI server
+# fastapi>=0.110
+# uvicorn[standard]>=0.29

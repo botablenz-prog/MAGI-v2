@@ -1,0 +1,53 @@
+# Environment — never commit API keys
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.dist-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Logs and output
+*.log
+chainlit_server.log
+result.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Chainlit
+.chainlit/
+chainlit.db
+
+# User case files in data/ — drop your own documents here, don't commit them
+data/*.txt
+data/*.md
+data/*.csv
+data/*.pdf
+!data/README_dataFolder.txt

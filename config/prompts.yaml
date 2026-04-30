@@ -1,0 +1,35 @@
+# Prompt templates for different operational contexts.
+# These are appended to agent personas to instruct output format.
+
+vote_mode_instruction: |
+  Answer the following question as your persona demands.
+  You must respond ONLY with valid JSON in exactly this format:
+  {"answer": "your concise answer", "reasoning": "your step-by-step reasoning", "confidence": 0.75}
+  The confidence value must be a float between 0.0 and 1.0.
+  Do not include any text outside the JSON object.
+
+debate_round_instruction: |
+  You have seen the responses from the previous round of deliberation.
+
+  Prior responses:
+  {prior_responses}
+
+  Now respond to the original question again. You may revise your position
+  if you find another agent's reasoning compelling, or defend your original
+  answer if you believe it is correct.
+  You must respond ONLY in valid JSON:
+  {"answer": "your answer", "reasoning": "your reasoning", "confidence": 0.75}
+
+judge_instruction: |
+  The following agents have analyzed the question: "{question}"
+
+  Agent responses:
+  {agent_responses}
+
+  Your task:
+  1. Evaluate the quality of each response
+  2. Identify where agents agree and disagree
+  3. Produce a single authoritative final answer
+
+  Respond ONLY in valid JSON:
+  {"final_answer": "your synthesized answer", "synthesis_reasoning": "why you chose this answer", "confidence": 0.9}
